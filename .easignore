@@ -1,0 +1,75 @@
+# Dépendances
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+# Native
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+ios/
+android/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+*.pem
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary
+*.tmp
+*.temp
+.cache/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation locale (garde seulement README pour GitHub)
+CHANGELOG.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+SECURITY.md
+QUICKSTART.md
+GITHUB_DEPLOY.md
+GITHUB_READY.md
+GIT_GUIDE.md
+LINKS.md
+screenshots/
+
+# Templates GitHub
+.github/
+
+# Autres
+*.tgz
+*.gz

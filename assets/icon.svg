@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="200" fill="#0A0A0F"/>
+  
+  <!-- Gradient overlay -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="200" fill="url(#grad1)"/>
+  
+  <!-- Checkmark circle -->
+  <circle cx="512" cy="420" r="260" fill="none" stroke="#6366F1" stroke-width="36"/>
+  
+  <!-- Checkmark -->
+  <path d="M360 420 L460 520 L670 310" fill="none" stroke="#10B981" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Streak dots -->
+  <circle cx="340" cy="750" r="30" fill="#F59E0B"/>
+  <circle cx="440" cy="750" r="30" fill="#F59E0B"/>
+  <circle cx="540" cy="750" r="30" fill="#10B981"/>
+  <circle cx="640" cy="750" r="30" fill="#6366F1" opacity="0.5"/>
+  <circle cx="740" cy="750" r="30" fill="#6366F1" opacity="0.3"/>
+</svg>
